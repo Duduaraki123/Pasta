@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    background-color: rgb(115, 115, 255);
+}
+
+nav{
+    background-color: rgb(54, 54, 218);
+    color: white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(46, 228, 46);
+    padding: 5px;
+    border-radius: 15px;
+
+}
+
+nav a:hover{
+    background-color: rgb(11, 167, 11);
+}
+
+nav img{
+    height: 40px; ;
+}

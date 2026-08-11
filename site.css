@@ -1,0 +1,66 @@
+body{
+    background-color: rgb(41, 41, 41);
+}
+
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-seri;
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+    margin-top: 20px;
+}
+
+h4{
+    text-align: center;
+    margin: 0;
+    
+}
+
+img{
+    width: 200px;
+    
+}
+
+.card{
+    display: flex;
+    color: rgb(134, 130, 130);
+    flex-direction: column; 
+    gap: 3px;
+
+
+}
+
+
+.card img{
+    border-radius: 5px;
+    height: 100px;
+    transition: 0.4s;
+}
+
+.card img:hover{
+    opacity: 0.5;
+    
+}
+
+.jogos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.container{
+    display: flex;
+    align-items: flex-start;  
+    gap: 10px;
+}
+
+.container p{
+    margin: 0;
+}
+
+p{
+    text-align: justify;
+}
+
